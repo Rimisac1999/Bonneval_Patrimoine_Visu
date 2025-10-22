@@ -1,0 +1,397 @@
+{
+  "family_members": [
+    {
+      "name": "Jean de Bonneval",
+      "role": "Gérant",
+      "age": 55,
+      "status": "TNS/Associé Bonchateau",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal France"
+    },
+    {
+      "name": "Anne de Bonneval", 
+      "role": "Associé Travailleur",
+      "age": 52,
+      "status": "Profession Libérale psychologue",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal France"
+    },
+    {
+      "name": "Casimir de Bonneval",
+      "role": "Salarié Saipem",
+      "age": 25,
+      "status": "Autonome",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal France (potentiel expat 2027/2028)"
+    },
+    {
+      "name": "Masha de Bonneval",
+      "role": "Étudiante",
+      "age": 23,
+      "status": "Dépendante parents",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal UK (dans enveloppe fiscale parents)"
+    },
+    {
+      "name": "Poppy de Bonneval",
+      "role": "Étudiante",
+      "age": 19,
+      "status": "Dépendante parents",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal France"
+    },
+    {
+      "name": "Pénélope de Bonneval",
+      "role": "Lycéenne",
+      "age": 14,
+      "status": "Dépendante parents",
+      "nationality": "Française",
+      "fiscal_status": "Résident fiscal France"
+    }
+  ],
+  
+  "assets": [
+    {
+      "name": "Bonchateau SARL",
+      "asset_type": "Entreprise",
+      "current_value": 1500000,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "SARL",
+      "owner_percentages": "{\"Jean de Bonneval\": 99, \"Anne de Bonneval\": 1}",
+      "annual_yield": 0,
+      "notes": "CA 6M€, Marge brute 18%, Marge net variable"
+    },
+    {
+      "name": "Les Verreries SCI",
+      "asset_type": "Immobilier",
+      "current_value": 400000,
+      "acquisition_value": 350000,
+      "acquisition_date": "2020-01-01",
+      "ownership_structure": "SCI IR",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "annual_yield": 7.8,
+      "notes": "Loyer 2600€/mois, SCI IR"
+    },
+    {
+      "name": "Loi Pinel Vertou",
+      "asset_type": "Immobilier",
+      "current_value": 300000,
+      "acquisition_value": 300000,
+      "acquisition_date": "2022-01-01",
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "annual_yield": 0,
+      "notes": "Expiration dans 3 ans, autofinance entre économie d'impôt et loyer"
+    },
+    {
+      "name": "IMOFI 42 SCI",
+      "asset_type": "SCPI",
+      "current_value": 300000,
+      "acquisition_value": 300000,
+      "acquisition_date": "2021-01-01",
+      "ownership_structure": "SCI à l'IS",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "annual_yield": 5.0,
+      "notes": "SCI détentrice de parts SCPI, rendement 6.5% à 3.5% selon gestion"
+    },
+    {
+      "name": "PER Jean de Bonneval",
+      "asset_type": "Épargne Retraite",
+      "current_value": 300000,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Plan Épargne Retraite"
+    },
+    {
+      "name": "PEE JdB et AdB",
+      "asset_type": "Épargne Salariale",
+      "current_value": 100000,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "annual_yield": 0,
+      "notes": "Plan Épargne Entreprise, pas entièrement à maturité"
+    },
+    {
+      "name": "Assurance Vie BNP",
+      "asset_type": "Assurance Vie",
+      "current_value": 250000,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Gestion profilée chez BNP"
+    },
+    {
+      "name": "Réserve de Cash",
+      "asset_type": "Liquidités",
+      "current_value": 27000,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Cash disponible"
+    },
+    {
+      "name": "CTO BNP",
+      "asset_type": "Bourse",
+      "current_value": 4500,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Compte Titres Ordinaire"
+    },
+    {
+      "name": "Range Rover",
+      "asset_type": "Véhicule",
+      "current_value": 50000,
+      "acquisition_value": 80000,
+      "acquisition_date": "2020-01-01",
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Véhicule en nom propre"
+    },
+    {
+      "name": "Defender",
+      "asset_type": "Véhicule",
+      "current_value": 15000,
+      "acquisition_value": 15000,
+      "acquisition_date": "2023-01-01",
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Véhicule en nom propre"
+    },
+    {
+      "name": "Golf VI",
+      "asset_type": "Véhicule",
+      "current_value": 10000,
+      "acquisition_value": 10000,
+      "acquisition_date": "2022-01-01",
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Véhicule en nom propre"
+    },
+    {
+      "name": "MG B",
+      "asset_type": "Véhicule",
+      "current_value": 10000,
+      "acquisition_value": 10000,
+      "acquisition_date": "2021-01-01",
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Véhicule en nom propre"
+    },
+    {
+      "name": "Crypto",
+      "asset_type": "Crypto",
+      "current_value": 0,
+      "acquisition_value": null,
+      "acquisition_date": null,
+      "ownership_structure": "Nom propre",
+      "owner_percentages": "{\"Jean de Bonneval\": 100}",
+      "annual_yield": 0,
+      "notes": "Portefeuille crypto à 0€"
+    }
+  ],
+  
+  "liabilities": [
+    {
+      "name": "Les Verreries",
+      "liability_type": "Prêt Immobilier",
+      "outstanding_amount": 150000,
+      "original_amount": 200000,
+      "interest_rate": 2.5,
+      "monthly_payment": 2500,
+      "remaining_months": 60,
+      "start_date": "2020-01-01",
+      "end_date": "2025-01-01",
+      "ownership_structure": "50/50 JdB/AdB",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "notes": "Prêt Les Verreries SCI, 5 ans restants"
+    },
+    {
+      "name": "Maison Loi Pinel",
+      "liability_type": "Prêt Immobilier",
+      "outstanding_amount": 180000,
+      "original_amount": 250000,
+      "interest_rate": 1.8,
+      "monthly_payment": 1200,
+      "remaining_months": 36,
+      "start_date": "2022-01-01",
+      "end_date": "2025-01-01",
+      "ownership_structure": "50/50 JdB/AdB",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "notes": "Autofinance entre économie d'impôt et loyer, possible revente avant fin crédit"
+    },
+    {
+      "name": "IMOFI",
+      "liability_type": "Prêt Immobilier",
+      "outstanding_amount": 200000,
+      "original_amount": 300000,
+      "interest_rate": 2.2,
+      "monthly_payment": 1800,
+      "remaining_months": 120,
+      "start_date": "2021-01-01",
+      "end_date": "2031-01-01",
+      "ownership_structure": "50/50 JdB/AdB",
+      "owner_percentages": "{\"Jean de Bonneval\": 50, \"Anne de Bonneval\": 50}",
+      "notes": "Prêt IMOFI 42 SCI"
+    }
+  ],
+  
+  "income_streams": [
+    {
+      "name": "Salaire Bonchateau JdB",
+      "income_type": "Salaire",
+      "annual_amount": 230000,
+      "monthly_amount": 19167,
+      "source": "Bonchateau SARL",
+      "owner": "Jean de Bonneval",
+      "taxable": true,
+      "social_charges": true,
+      "notes": "Revenu Bonchateau environ 230k€ brut"
+    },
+    {
+      "name": "Petit salaire Bonchateau AdB",
+      "income_type": "Salaire",
+      "annual_amount": 15000,
+      "monthly_amount": 1250,
+      "source": "Bonchateau SARL",
+      "owner": "Anne de Bonneval",
+      "taxable": true,
+      "social_charges": true,
+      "notes": "Petit salaire Bonchateau"
+    },
+    {
+      "name": "Profession Libérale AdB",
+      "income_type": "Profession Libérale",
+      "annual_amount": 25000,
+      "monthly_amount": 2083,
+      "source": "Cabinet psychologue",
+      "owner": "Anne de Bonneval",
+      "taxable": true,
+      "social_charges": true,
+      "notes": "Profession Libérale psychologue"
+    },
+    {
+      "name": "Loyer Les Verreries",
+      "income_type": "Revenus Fonciers",
+      "annual_amount": 31200,
+      "monthly_amount": 2600,
+      "source": "Les Verreries SCI",
+      "owner": "Jean de Bonneval",
+      "taxable": true,
+      "social_charges": false,
+      "notes": "Bonchateau verse loyer 2600€/mois"
+    },
+    {
+      "name": "Dividendes SCPI IMOFI",
+      "income_type": "Dividendes",
+      "annual_amount": 15000,
+      "monthly_amount": 1250,
+      "source": "IMOFI 42 SCI",
+      "owner": "Jean de Bonneval",
+      "taxable": true,
+      "social_charges": false,
+      "notes": "Rendement SCPI 5% sur 300k€"
+    },
+    {
+      "name": "Salaire Saipem CdB",
+      "income_type": "Salaire",
+      "annual_amount": 65000,
+      "monthly_amount": 5417,
+      "source": "Saipem",
+      "owner": "Casimir de Bonneval",
+      "taxable": true,
+      "social_charges": true,
+      "notes": "50-80k€ brut/an selon rotations"
+    },
+    {
+      "name": "BonnevalSolutions CdB",
+      "income_type": "Auto-Entrepreneur",
+      "annual_amount": 2000,
+      "monthly_amount": 167,
+      "source": "BonnevalSolutions",
+      "owner": "Casimir de Bonneval",
+      "taxable": true,
+      "social_charges": true,
+      "notes": "CA négligeable en hausse, objectif 10-20k€ 2026"
+    }
+  ],
+  
+  "scenarios": [
+    {
+      "name": "Situation Actuelle",
+      "description": "Configuration actuelle sans optimisation",
+      "is_active": true
+    },
+    {
+      "name": "Expatriation Bulgarie",
+      "description": "Expatriation JdB, AdB et PedB en Bulgarie avec Bonchateau Bulgarie",
+      "is_active": false
+    },
+    {
+      "name": "Holding Familiale",
+      "description": "Création holding familiale avec régime mère-fille",
+      "is_active": false
+    },
+    {
+      "name": "Optimisation Transmission",
+      "description": "Donations en pleine propriété et usufruit temporaire",
+      "is_active": false
+    }
+  ],
+  
+  "scenario_parameters": [
+    {
+      "scenario_id": 2,
+      "parameter_name": "bulgarian_tax_rate",
+      "parameter_value": "10",
+      "parameter_type": "float"
+    },
+    {
+      "scenario_id": 2,
+      "parameter_name": "exit_tax_calculation",
+      "parameter_value": "true",
+      "parameter_type": "boolean"
+    },
+    {
+      "scenario_id": 3,
+      "parameter_name": "holding_ownership_percentage",
+      "parameter_value": "100",
+      "parameter_type": "float"
+    },
+    {
+      "scenario_id": 3,
+      "parameter_name": "dividend_distribution",
+      "parameter_value": "true",
+      "parameter_type": "boolean"
+    },
+    {
+      "scenario_id": 4,
+      "parameter_name": "donation_amount_per_child",
+      "parameter_value": "100000",
+      "parameter_type": "float"
+    },
+    {
+      "scenario_id": 4,
+      "parameter_name": "usufruit_duration",
+      "parameter_value": "15",
+      "parameter_type": "integer"
+    }
+  ]
+}
+
